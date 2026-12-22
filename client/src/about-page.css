@@ -1,0 +1,433 @@
+.about-page {
+  overflow: hidden;
+}
+
+.about-masthead {
+  position: relative;
+  padding: 82px 0 25px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at 86% 22%, #1d4d8b40, transparent 34%),
+    linear-gradient(135deg, var(--bg), #0e192c 80%);
+}
+
+.about-masthead::after {
+  position: absolute;
+  top: -190px;
+  right: -100px;
+  width: 560px;
+  height: 560px;
+  border: 1px solid #60a5fa20;
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.about-title-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: end;
+  gap: 80px;
+  padding: 48px 0 64px;
+}
+
+.about-title-grid h1 {
+  margin: 0;
+  font: 800 clamp(46px, 5.2vw, 68px)/1.03 Manrope, sans-serif;
+  letter-spacing: -.065em;
+}
+
+.about-title-grid h1 em,
+.about-manifesto h2 em,
+.about-capability-heading h2 em,
+.about-principles h2 em,
+.about-contact-content h2 em {
+  color: #60a5fa;
+  font-style: normal;
+}
+
+.about-title-aside {
+  padding: 7px 0 5px 22px;
+  border-left: 2px solid var(--cyan);
+}
+
+.about-aside-index {
+  color: var(--cyan);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.about-title-aside p {
+  margin: 15px 0 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-title-aside .text-link,
+.about-capability-heading .text-link {
+  margin: 0;
+}
+
+.about-masthead-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.about-masthead-footer span:last-child {
+  color: var(--cyan);
+}
+
+.about-manifesto {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 65px;
+  padding-top: 110px;
+  padding-bottom: 115px;
+}
+
+.about-section-index {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding-top: 8px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.about-section-index span:first-child {
+  color: var(--cyan);
+  font-size: 12px;
+}
+
+.about-manifesto h2,
+.about-capability-heading h2,
+.about-principles h2 {
+  margin: 0;
+  font: 800 clamp(34px, 4.4vw, 56px)/1.12 Manrope, sans-serif;
+  letter-spacing: -.045em;
+}
+
+.about-manifesto-copy {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 860px;
+  margin-top: 35px;
+}
+
+.about-manifesto-copy p,
+.about-capability-heading > p,
+.about-contact-content > div > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.about-capabilities {
+  padding: 100px 0;
+  background: var(--surface);
+}
+
+.about-capabilities-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, .7fr) minmax(0, 1.3fr);
+  gap: 78px;
+}
+
+.about-capability-heading .about-section-index {
+  margin-bottom: 25px;
+}
+
+.about-capability-heading h2 {
+  font-size: clamp(36px, 4vw, 50px);
+}
+
+.about-capability-heading > p {
+  margin: 19px 0 24px;
+}
+
+.about-service-list {
+  border-top: 1px solid var(--line);
+}
+
+.about-service-row {
+  display: grid;
+  grid-template-columns: 34px 38px minmax(0, 1fr) 38px;
+  align-items: center;
+  gap: 16px;
+  padding: 21px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.about-service-index {
+  align-self: start;
+  padding-top: 4px;
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.about-service-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: #60a5fa;
+}
+
+.about-service-copy h3 {
+  margin: 0 0 5px;
+  font: 700 15px Manrope, sans-serif;
+}
+
+.about-service-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.about-service-row > a {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--cyan);
+  transition: color 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.about-service-row > a:hover {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: white;
+}
+
+.about-principles {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 65px;
+  padding-top: 110px;
+  padding-bottom: 120px;
+}
+
+.about-principles h2 {
+  margin-bottom: 30px;
+}
+
+.about-principles-list {
+  border-top: 1px solid var(--line);
+}
+
+.about-principle-row {
+  display: grid;
+  grid-template-columns: 40px minmax(190px, .8fr) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.about-principle-row > span {
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.about-principle-row h3 {
+  margin: 0;
+  font: 700 15px Manrope, sans-serif;
+}
+
+.about-principle-row p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.about-contact-band {
+  padding: 75px 0;
+  border-top: 1px solid #3b82f644;
+  background:
+    radial-gradient(ellipse at 80% 10%, #2563eb44, transparent 40%),
+    linear-gradient(110deg, #10264a, #0d1930);
+}
+
+.about-contact-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+}
+
+.about-contact-content h2 {
+  margin: 17px 0 12px;
+  font: 800 clamp(38px, 5vw, 60px)/1.07 Manrope, sans-serif;
+  letter-spacing: -.05em;
+}
+
+.about-contact-content > div > p {
+  max-width: 480px;
+}
+
+.app.light .about-masthead {
+  background:
+    radial-gradient(ellipse at 86% 22%, #bfdbfe70, transparent 34%),
+    linear-gradient(135deg, var(--bg), #eaf2ff 80%);
+}
+
+.app.light .about-capabilities {
+  background: #eaf0fa;
+}
+
+@media (max-width: 900px) {
+  .about-title-grid {
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 35px;
+  }
+
+  .about-manifesto,
+  .about-principles {
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .about-capabilities-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-capability-heading {
+    max-width: 600px;
+  }
+
+  .about-principle-row {
+    grid-template-columns: 35px minmax(160px, .8fr) minmax(0, 1fr);
+    gap: 13px;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-masthead {
+    padding-top: 62px;
+    padding-bottom: 22px;
+  }
+
+  .about-title-grid {
+    grid-template-columns: 1fr;
+    gap: 27px;
+    padding: 36px 0 39px;
+  }
+
+  .about-title-grid h1 {
+    font-size: clamp(43px, 12vw, 62px);
+  }
+
+  .about-title-aside {
+    max-width: 360px;
+  }
+
+  .about-masthead-footer {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 8px;
+  }
+
+  .about-manifesto,
+  .about-principles {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-top: 72px;
+    padding-bottom: 78px;
+  }
+
+  .about-manifesto h2,
+  .about-capability-heading h2,
+  .about-principles h2 {
+    font-size: 36px;
+  }
+
+  .about-manifesto-copy {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .about-capabilities {
+    padding: 72px 0;
+  }
+
+  .about-capabilities-layout {
+    gap: 30px;
+  }
+
+  .about-service-row {
+    grid-template-columns: 26px 34px minmax(0, 1fr) 32px;
+    gap: 9px;
+    padding: 17px 0;
+  }
+
+  .about-service-copy h3 {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .about-service-copy p {
+    font-size: 11px;
+  }
+
+  .about-service-row > a {
+    width: 30px;
+    height: 30px;
+  }
+
+  .about-principle-row {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 8px 14px;
+    padding: 18px 0;
+  }
+
+  .about-principle-row p {
+    grid-column: 2;
+  }
+
+  .about-contact-band {
+    padding: 62px 0;
+  }
+
+  .about-contact-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-page *,
+  .about-page *::before,
+  .about-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

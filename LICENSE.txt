@@ -1,0 +1,1 @@
+Project source code is provided to the recipient for customization and use in their Raven Technologies website. Third-party dependencies retain their own licenses. Google Fonts are served under their respective open font licenses; consult each font family license before redistribution. No third-party stock photography is bundled.

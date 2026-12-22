@@ -1,0 +1,451 @@
+:root {
+  --brand-black: #070014;
+  --brand-purple: #8B3DFF;
+  --brand-pink: #FF4FD8;
+  --brand-glow-blue: #22D3EE;
+  --brand-soft-flash: #F5E9FF;
+}
+
+.app {
+  --bg: var(--brand-black);
+  --surface: #110822;
+  --surface2: #1b0e30;
+  --text: var(--brand-soft-flash);
+  --muted: #b9a9ca;
+  --line: #38244f;
+  --blue: var(--brand-purple);
+  --cyan: var(--brand-glow-blue);
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.app.light {
+  --brand-black: #1d1a20;
+  --brand-purple: #6b2fa0;
+  --brand-pink: #922b4f;
+  --brand-glow-blue: #0c6671;
+  --brand-soft-flash: #f5f2ed;
+  --bg: #f5f2ed;
+  --surface: #ffffff;
+  --surface2: #ece8e2;
+  --text: #1d1a20;
+  --muted: #554d55;
+  --line: #d7d0c9;
+  --blue: #6b2fa0;
+  --cyan: #0c6671;
+  color-scheme: light;
+}
+
+.app {
+  color-scheme: dark;
+  font-size: 16px;
+}
+
+body {
+  line-height: 1.55;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--brand-glow-blue);
+  outline-offset: 3px;
+}
+
+.icon-btn {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.btn,
+.project-filter,
+input,
+select {
+  min-height: 44px;
+}
+
+.nav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.app.light .nav a:hover,
+.app.light .nav a.active {
+  color: var(--text);
+}
+
+.app.light .nav-cta:hover {
+  color: var(--brand-purple) !important;
+}
+
+.app.light .brand-mark,
+.app.light .hero-app-logo,
+.app.light .hero-phone-brand span,
+.app.light .hero-scene-caption > span {
+  color: #ffffff;
+}
+
+.app.light .primary {
+  border-color: #721a35;
+  background: linear-gradient(115deg, #721a35, #922b4f);
+  box-shadow: 0 8px 20px #721a3526;
+  color: #ffffff;
+}
+
+.app.light .primary:hover {
+  border-color: #531126;
+  background: #531126;
+  color: #ffffff;
+}
+
+.app.light .project-filter:hover,
+.app.light .project-filter.active {
+  background: color-mix(in srgb, var(--brand-purple) 12%, var(--surface));
+  color: var(--text);
+}
+
+.app.light .about-service-row > a:hover {
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.brand-mark,
+.hero-app-logo,
+.hero-phone-brand span,
+.hero-scene-caption > span {
+  background: linear-gradient(135deg, var(--brand-purple), var(--brand-pink));
+  color: var(--brand-black);
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--brand-soft-flash);
+}
+
+.nav-cta {
+  border-color: #8B3DFF88;
+}
+
+.nav-cta:hover {
+  border-color: var(--brand-glow-blue);
+  color: var(--brand-soft-flash) !important;
+}
+
+.eyebrow,
+.trust-line svg,
+.text-link,
+.service-list article > span,
+.service-card a,
+.arrow-circle,
+.contact-note > span,
+.about-service-index,
+.about-service-row > a,
+.about-principle-row > span,
+.project-status,
+.project-detail-grid li svg,
+.about-service-icon {
+  color: var(--brand-purple);
+}
+
+.eyebrow span,
+.hero-app-summary > div:nth-child(3) i,
+.hero-scene-badge i {
+  background: var(--brand-pink);
+  box-shadow: 0 0 14px #FF4FD870;
+}
+
+.hero h1 em,
+.page h1 em,
+.section h2 em,
+.cta h2 em,
+.project-archive h1 em,
+.approach-copy h2 em,
+.services-section h2 em,
+.projects-section h2 em,
+.about-title-grid h1 em,
+.about-manifesto h2 em,
+.about-capability-heading h2 em,
+.about-principles h2 em,
+.about-contact-content h2 em {
+  color: var(--brand-pink);
+}
+
+.primary {
+  border: 1px solid var(--brand-purple);
+  background: linear-gradient(115deg, var(--brand-purple), var(--brand-pink));
+  box-shadow: 0 10px 30px #8B3DFF45;
+  color: var(--brand-black);
+}
+
+.primary:hover {
+  border-color: var(--brand-glow-blue);
+  background: var(--brand-soft-flash);
+  color: var(--brand-black);
+}
+
+.secondary:hover {
+  border-color: var(--brand-glow-blue);
+}
+
+.service-icon,
+.student-icon {
+  background: #8B3DFF24;
+  color: var(--brand-glow-blue);
+}
+
+.student-icon {
+  border-color: #8B3DFF88;
+}
+
+.service-card:hover,
+.detailed-service-card:hover,
+.project-card:hover {
+  border-color: var(--brand-purple);
+}
+
+.about-service-row > a:hover {
+  border-color: var(--brand-purple);
+  background: var(--brand-purple);
+  color: var(--brand-black);
+}
+
+.about-masthead {
+  background:
+    radial-gradient(ellipse at 86% 22%, #8B3DFF38, transparent 34%),
+    linear-gradient(135deg, var(--bg), #1b0e30 80%);
+}
+
+.about-contact-band {
+  border-top-color: #FF4FD870;
+  background:
+    radial-gradient(ellipse at 80% 10%, #FF4FD838, transparent 40%),
+    linear-gradient(110deg, #21103a, var(--brand-black));
+}
+
+.project-filter:hover,
+.project-filter.active {
+  border-color: var(--brand-purple);
+  background: #8B3DFF2b;
+  color: var(--brand-soft-flash);
+}
+
+.project-filter.active {
+  box-shadow: inset 0 0 0 1px var(--brand-purple);
+}
+
+.project-detail-art,
+.project-visual {
+  background: radial-gradient(ellipse at 50% 45%, #49227a 0, #211032 48%, var(--brand-black) 100%);
+}
+
+.project-visual-02 {
+  background: radial-gradient(ellipse at 50% 45%, #173c59 0, #211032 48%, var(--brand-black) 100%);
+}
+
+.project-detail-art strong {
+  border-color: #F5E9FF99;
+  background: linear-gradient(140deg, var(--brand-purple), var(--brand-pink));
+  box-shadow: 0 0 70px #8B3DFF66;
+  color: var(--brand-black);
+}
+
+.student-section {
+  background:
+    radial-gradient(ellipse at 12% 50%, #22D3EE24, transparent 35%),
+    linear-gradient(110deg, #21103a, var(--brand-black));
+}
+
+.app.light .section-muted,
+.app.light .about-capabilities {
+  background: var(--surface2);
+}
+
+.app.light .about-masthead {
+  background:
+    radial-gradient(ellipse at 86% 22%, #8B3DFF20, transparent 34%),
+    linear-gradient(135deg, var(--bg), #eee1fa 80%);
+}
+
+.app.light .about-contact-band {
+  background:
+    radial-gradient(ellipse at 80% 10%, #FF4FD820, transparent 40%),
+    linear-gradient(110deg, #f3e5ff, #eadcf6);
+}
+
+.app.light .project-detail-art,
+.app.light .project-visual {
+  background-image: radial-gradient(ellipse at 50% 45%, #e1caff 0, #eee1fa 55%, #F5E9FF 100%);
+}
+
+.hero-product-scene::before {
+  border-color: #F5E9FF20;
+  background:
+    radial-gradient(ellipse at 68% 46%, #8B3DFF38, transparent 53%),
+    linear-gradient(135deg, #F5E9FF08, transparent 58%),
+    repeating-linear-gradient(0deg, transparent 0 29px, #F5E9FF0d 30px),
+    repeating-linear-gradient(90deg, transparent 0 29px, #F5E9FF0d 30px);
+}
+
+.hero-scene-halo {
+  background: radial-gradient(ellipse, #FF4FD866 0, #8B3DFF20 45%, transparent 72%);
+}
+
+.hero-scene-ring {
+  border-color: #F5E9FF42;
+}
+
+.hero-scene-ring-two {
+  border-color: #22D3EE85;
+}
+
+.hero-laptop-screen {
+  border-color: #F5E9FF88;
+  background: linear-gradient(145deg, #281544, #10051d 78%);
+  box-shadow: 0 25px 60px #0009, 0 0 42px #8B3DFF45, inset 0 1px #ffffff5c;
+}
+
+.hero-laptop-screen::after,
+.software-window::after {
+  background: linear-gradient(90deg, var(--brand-purple), var(--brand-glow-blue));
+}
+
+.hero-app-summary > div:first-child i,
+.hero-app-summary > div:nth-child(2) i {
+  background: linear-gradient(90deg, var(--brand-soft-flash), #cdb8e8);
+}
+
+.hero-app-rail i,
+.hero-phone-nav i {
+  border-color: #F5E9FF70;
+  background: #8B3DFF30;
+}
+
+.hero-phone-screen {
+  background: linear-gradient(160deg, #392060, #10051d 74%);
+}
+
+.hero-phone-card,
+.hero-phone-bars {
+  border-color: #F5E9FF30;
+  background-color: #211032;
+}
+
+.hero-app-chart span,
+.hero-phone-bars i {
+  background: linear-gradient(180deg, var(--brand-glow-blue), var(--brand-purple));
+  box-shadow: 0 0 15px #22D3EE50;
+}
+
+.hero-phone {
+  border-color: #F5E9FF88;
+  background: linear-gradient(135deg, #5b3385, #150a22 35%, #302044);
+}
+
+.hero-phone-card i,
+.hero-scene-cube,
+.software-float,
+.software-scene-multiplayer-game .software-float-one {
+  border-color: #F5E9FF99;
+  background: linear-gradient(145deg, var(--brand-purple), var(--brand-pink));
+}
+
+.hero-scene-badge,
+.hero-scene-caption {
+  border-color: #F5E9FF55;
+  background: #110822ed;
+}
+
+.hero-app-chart-title b {
+  color: var(--brand-soft-flash);
+}
+
+.software-window {
+  border-color: #F5E9FF88;
+  background: linear-gradient(145deg, #281544, #10051d);
+}
+
+.software-toolbar {
+  color: var(--brand-soft-flash);
+}
+
+.software-rail i {
+  border-color: #F5E9FF70;
+  background: #8B3DFF30;
+}
+
+.software-data-view span {
+  background: linear-gradient(180deg, var(--brand-glow-blue), var(--brand-pink));
+}
+
+.software-scene-multiplayer-game .software-window {
+  background: linear-gradient(145deg, #42205e, #10051d);
+}
+
+.software-scene-multiplayer-game .software-toolbar {
+  color: var(--brand-glow-blue);
+}
+
+.app.light .hero-product-scene::before {
+  border-color: #07001420;
+  background:
+    radial-gradient(ellipse at 68% 46%, #8B3DFF1c, transparent 53%),
+    linear-gradient(135deg, #F5E9FF26, transparent 58%),
+    repeating-linear-gradient(0deg, transparent 0 29px, #0700140b 30px),
+    repeating-linear-gradient(90deg, transparent 0 29px, #0700140b 30px);
+}
+
+.app.light .hero-laptop-screen,
+.app.light .software-window {
+  border-color: #8B3DFF;
+  background: linear-gradient(145deg, #fffaff, #eee1fa 78%);
+}
+
+.app.light .hero-phone-screen {
+  background: linear-gradient(160deg, #fffaff, #e7d9f4 74%);
+}
+
+.app.light .hero-phone-card,
+.app.light .hero-phone-bars {
+  border-color: #07001422;
+  background-color: #fffaff;
+}
+
+.app.light .hero-app-rail i,
+.app.light .hero-phone-nav i {
+  border-color: #8B3DFF7a;
+  background: #8B3DFF1c;
+}
+
+.app.light .hero-app-logo,
+.app.light .hero-phone-brand span,
+.app.light .hero-scene-caption > span {
+  color: var(--brand-black);
+}
+
+.app.light .hero-scene-badge,
+.app.light .hero-scene-caption {
+  border-color: #d7c3ed;
+  background: #fffdfbed;
+}
+
+.app.light .hero-scene-badge,
+.app.light .hero-scene-caption b {
+  color: #1b1028;
+}
+
+.app.light .hero-scene-caption small {
+  color: #655576;
+}
